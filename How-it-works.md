@@ -1,3 +1,6 @@
+### How does BigNbr can handle such large numbers?
+>BigNbr handle the number like you are calculating on paper. Digit by digit using an string (char array). Because it's easier for the computer the string will be prepared by setting the value of the letter to its int like counterpart. This means that the letter 0 which has the value 48 will be saved with the value of 0. Before printing it will add 48 to make it the letter 0 again.
+
 ### Why using additions?
 >Because a lot of arithmetic functions can be done using additions, its a lot easier to implement this way. Also its easier to understand and maintain.
 
