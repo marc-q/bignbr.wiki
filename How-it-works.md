@@ -30,3 +30,8 @@
 * (-11) x 5 = -55 :point_right: (-5) + (-5) + (-5) + (-5) + (-5) + (-5) + (-5) + (-5) + (-5) + (-5) + (-5)
 
 * (-11) x (-5) = 55 :point_right: 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5
+
+## Power
+>:information_source: Because converting this into addition would be to long, this is converted to multiplication. The section above explains how to convert multiplication into addition.
+
+* 11 ^ 5 = 161051 :point_right: 11 x 11 x 11 x 11 x 11
